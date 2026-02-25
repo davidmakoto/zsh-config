@@ -1,0 +1,1 @@
+/home/david/.zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
